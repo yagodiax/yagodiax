@@ -14,24 +14,20 @@
 
 ## 🧑‍💻 Sobre mim
 
-Sou desenvolvedor de software e estudante de **Redes de Computadores**, interessado em tecnologia, desenvolvimento de aplicações e infraestrutura de TI.
+Desenvolvedor de software e estudante de **Redes de Computadores**. Gosto de criar soluções tecnológicas, desenvolver aplicações e explorar infraestrutura de TI.
 
-- 💻 Desenvolvo aplicações web e desktop para resolver problemas reais e otimizar processos.
-- 🚀 Crio e mantenho projetos próprios por meio da **Orizon Soluções**.
-- 🌐 Estudo redes de computadores, protocolos, infraestrutura e suporte técnico.
-- 🛠️ Também tenho interesse em manutenção de equipamentos, configuração de redes e soluções de tecnologia.
-- 📚 Estou sempre aprimorando meus conhecimentos e explorando novas ferramentas.
+- 💻 Desenvolvimento de aplicações web e desktop.
+- 🚀 Projetos próprios pela **Orizon Soluções**.
+- 🌐 Interesse em redes, infraestrutura e suporte técnico.
 
-## 🛠️ Tecnologias e conhecimentos
+## 🛠️ Tecnologias
 
-### Desenvolvimento e programação
+### Desenvolvimento
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-### Frontend e aplicações
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -55,88 +51,49 @@ Sou desenvolvedor de software e estudante de **Redes de Computadores**, interess
 ![Wi-Fi](https://img.shields.io/badge/Wi--Fi-0052CC?style=flat-square&logo=wifi&logoColor=white)
 ![Ethernet](https://img.shields.io/badge/Ethernet-333333?style=flat-square)
 
-Conhecimentos em infraestrutura de TI, configuração e suporte de equipamentos, manutenção de computadores e sistemas de CFTV.
-
-### Ferramentas e plataformas
+### Ferramentas
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## 🎓 Formação
-
-**Redes de Computadores — UNISUAM**
-
-Estudante de Redes de Computadores, com foco em fundamentos de redes, arquitetura, protocolos e infraestrutura de comunicação.
-
 ## 🏢 Orizon Soluções
 
-Sou fundador da **Orizon Soluções**, iniciativa voltada ao desenvolvimento de soluções tecnológicas e suporte de TI para pequenas empresas.
-
-- 💻 Desenvolvimento de sistemas e aplicações sob medida.
-- 🌐 Criação e publicação de sites institucionais.
-- 🛠️ Montagem, manutenção e suporte de equipamentos.
-- 📹 Manutenção e suporte em sistemas de CFTV.
-- 🌐 Apoio em infraestrutura e redes de computadores.
+Fundador da **Orizon Soluções**, iniciativa focada em desenvolvimento de software e soluções de tecnologia para pequenas empresas.
 
 <a href="https://github.com/Orizon-Solucoes">
-  <img src="https://img.shields.io/badge/Conhecer%20a%20Orizon%20Soluções-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub%20da%20Orizon-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://orizonsolucoes.vercel.app/">
-  <img src="https://img.shields.io/badge/Acessar%20site-1677FF?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Site%20institucional-1677FF?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 ## 🚀 Projetos em destaque
 
-### SEICE Manager
+### [SEICE Manager](https://github.com/Orizon-Solucoes/seice-manager)
+Sistema web para gestão de equipamentos de TI, inventário, QR Codes e histórico de manutenções em ambiente escolar.
 
-Sistema web de gestão de tecnologia para ambiente escolar. Centraliza o inventário de equipamentos, consulta por QR Code, histórico de manutenções e acompanhamento de reparos, com suporte à gestão de diferentes unidades.
+**Next.js · React · TypeScript · Tailwind CSS · TiDB**
 
-**Tecnologias:** Next.js · React · TypeScript · Tailwind CSS · MySQL/TiDB · Vercel
+[![Acessar sistema](https://img.shields.io/badge/Acessar%20sistema-1677FF?style=for-the-badge&logo=vercel&logoColor=white)](https://seicemanager.vercel.app/)
 
-<a href="https://github.com/Orizon-Solucoes/seice-manager">
-  <img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://seicemanager.vercel.app/">
-  <img src="https://img.shields.io/badge/Acessar%20Sistema-1677FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+### [Orizon Finance](https://github.com/Orizon-Solucoes/orizon-finance)
+Aplicação de gestão financeira pessoal, com controle de receitas, despesas, faturas e patrimônio financeiro.
 
-### Orizon Finance
+**Next.js · React · TypeScript · TiDB**
 
-Aplicação web de gestão financeira pessoal, com acompanhamento de receitas, despesas, faturas, evolução salarial, saldo em contas e reserva financeira.
+[![Acessar sistema](https://img.shields.io/badge/Acessar%20sistema-1677FF?style=for-the-badge&logo=vercel&logoColor=white)](https://orizonfinance.vercel.app/)
 
-**Tecnologias:** Next.js · React · TypeScript · TiDB/MySQL · Vercel
+### [Gestão Oliveira](https://github.com/Orizon-Solucoes/gestao-oliveira)
+Aplicação desktop para gestão comercial, vendas e controle de caixa.
 
-<a href="https://github.com/Orizon-Solucoes/orizon-finance">
-  <img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://orizonfinance.vercel.app/">
-  <img src="https://img.shields.io/badge/Acessar%20Sistema-1677FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+**Electron · React · TypeScript · Vite**
 
-### Gestão Oliveira
+### [Orizon Website](https://github.com/Orizon-Solucoes/orizon-website)
+Site institucional da Orizon Soluções.
 
-Aplicação desktop para gestão comercial, desenvolvida para centralizar operações de vendas e controle de caixa em uma interface prática.
-
-**Tecnologias:** Electron · React · TypeScript · Vite
-
-<a href="https://github.com/Orizon-Solucoes/gestao-oliveira">
-  <img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-### Orizon Website
-
-Site institucional da Orizon Soluções, desenvolvido para apresentar a empresa, seus serviços e suas soluções em tecnologia.
-
-**Tecnologias:** Next.js · React · TypeScript · Tailwind CSS · Vercel
-
-<a href="https://github.com/Orizon-Solucoes/orizon-website">
-  <img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://orizonsolucoes.vercel.app/">
-  <img src="https://img.shields.io/badge/Acessar%20site-1677FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+**Next.js · React · TypeScript · Tailwind CSS**
 
 ## 📊 Estatísticas do GitHub
 
@@ -152,4 +109,4 @@ Site institucional da Orizon Soluções, desenvolvido para apresentar a empresa,
 
 </div>
 
-<p align="center"><sub>Yago Dias · Desenvolvedor de Software · Orizon Soluções</sub></p>
+<p align="center"><sub>Yago Dias · GitHub</sub></p>
