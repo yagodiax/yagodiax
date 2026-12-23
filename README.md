@@ -7,9 +7,6 @@
   <a href="https://github.com/yagodiax">
     <img src="https://img.shields.io/badge/GitHub-yagodiax-181717?style=for-the-badge&logo=github"/>
   </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0077B5?style=for-the-badge&logo=linkedin"/>
-  </a>
 </p>
 
 ## 🧑‍💻 Sobre mim
